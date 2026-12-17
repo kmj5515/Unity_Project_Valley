@@ -136,3 +136,27 @@ crashlytics-build.properties
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# ---------------------------------------------------------------- MyGift (project-specific)
+# Old code copied from another project for reference only (not used by the game)
+/_Reference/
+/_Reference.meta
+
+# Editor / IDE local settings
+.vscode/
+.idea/
+
+# Unity player builds (Builds/ is ignored above), crash dumps, screenshots from -mygift-shots
+/[Ss]hots/
+*.dmp
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+# External assets (asset store models, music/SFX of unverified origin).
+# Kept locally for the personal build; the game falls back to procedural shapes and silence without them.
+/[Aa]ssets/[Rr]esources/[Mm]odels/
+/[Aa]ssets/[Rr]esources/[Mm]odels.meta
+/[Aa]ssets/[Rr]esources/[Aa]udio/
+/[Aa]ssets/[Rr]esources/[Aa]udio.meta
